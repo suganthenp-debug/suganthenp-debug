@@ -79,17 +79,24 @@ A repository for a smart parking application.
 "View Repository" (https://github.com/suganthenp-debug/smart-parking-app)
 
 ---
+👨‍💻 About Me
 
-📊 GitHub Statistics
+Hi! I'm Suganthen, an aspiring AI & Machine Learning enthusiast interested in exploring how technology can solve real-world problems.
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=suganthenp-debug&show_icons=true&theme=tokyonight" />
-</p><p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suganthenp-debug&layout=compact&theme=tokyonight" />
-</p>---
+- 🎓 Interested in Artificial Intelligence, Machine Learning, Deep Learning, and IoT.
+- 💻 Working with Python, Java, and MySQL.
+- 🤖 Exploring AI/ML frameworks like PyTorch, TensorFlow, and Scikit-learn.
+- 📊 Learning data analysis using NumPy, Pandas, and Matplotlib.
+- 🔧 Familiar with Google Colab, Jupyter Notebook, VS Code, Firebase, and GitHub.
+- 🌱 Always eager to learn new technologies and improve my programming skills.
+- 🚀 Interested in building practical projects and expanding my knowledge.
+
+My Goal: To continuously learn, experiment, and develop innovative technology solutions.
+
 
 🤝 Connect With Me
-
+suganthenp@gmail.com
+https://www.linkedin.com/in/suganthen-p-031728437/
 <p>
 <a href="https://github.com/suganthenp-debug">
 <img src="https://img.shields.io/badge/GitHub-suganthenp--debug-181717?style=for-the-badge&logo=github" />
